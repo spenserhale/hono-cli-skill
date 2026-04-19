@@ -1,6 +1,6 @@
 # hono-cli skill
 
-A Claude [skill](https://www.anthropic.com/news/skills) that teaches AI assistants how to use [`@hono/cli`](https://github.com/honojs/cli) — the official Hono CLI.
+An agent skill (SKILL.md format) that teaches AI assistants how to use [`@hono/cli`](https://github.com/honojs/cli) — the official Hono CLI.
 
 ## What's inside
 
@@ -17,24 +17,26 @@ The skill covers:
 - `hono serve` — local dev server with TS/JSX built in
 - `hono optimize` — tree-shake production bundles
 
-The skill is **network-driven**: `hono docs` and `hono search` hit hono.dev and Algolia live, so the skill stays fresh without a sync step. For offline / static Hono reference material, install the companion [`hono` skill](../hono-skill).
+The skill is **network-driven**: `hono docs` and `hono search` hit hono.dev and Algolia live, so it stays fresh without a sync step. For offline / static Hono reference material, install the companion [`hono` skill](https://github.com/spenserhale/hono-skill).
 
 ## Installing the skill
 
-Drop it into a Claude Code / Claude.ai skills directory:
+Drop it into your agent's skills directory. Example for Claude Code:
 
 ```sh
-# Claude Code (per-user skills)
+# copy just the skill folder
 cp -r skills/hono-cli ~/.claude/skills/
 
-# Or clone directly
-git clone https://github.com/<your-gh-user>/hono-cli-skill ~/.claude/skills/hono-cli-skill
+# or clone this whole repo
+git clone https://github.com/spenserhale/hono-cli-skill ~/.claude/skills/hono-cli-skill
 ```
 
-Then reload Claude Code (or restart Claude.ai).
+Then reload your agent so it picks up the new skill.
+
+Other agent runtimes that understand the SKILL.md format should work the same way — point them at `skills/hono-cli/`.
 
 ## Related
 
 - Upstream CLI: https://github.com/honojs/cli
-- Companion skill (offline docs): [`hono-skill`](../hono-skill)
+- Companion skill (offline docs): https://github.com/spenserhale/hono-skill
 - Hono: https://hono.dev

@@ -1,6 +1,6 @@
 ---
 name: hono-cli
-description: Use the Hono CLI (@hono/cli) to work with Hono apps from the terminal — fetch live docs (`hono docs`), search docs via Algolia (`hono search`), invoke routes against a local app file (`hono request`), run a dev server (`hono serve`), and tree-shake bundles (`hono optimize`). Invoke this skill whenever the user mentions the Hono CLI, runs `hono` commands, asks how to look up Hono docs from the terminal, wants a quick dev server for a Hono app, or needs to optimize a Hono bundle — even if they don't explicitly name the skill. Also use it when the user is in a Hono project and asks for docs or to test a route locally; the CLI fetches live data and is usually faster than reading source.
+description: Use `@hono/cli` from the terminal — `hono docs`/`hono search` for live Hono docs, `hono request` to invoke a local app's routes, `hono serve` for a TS/JSX dev server, `hono optimize` to tree-shake bundles. Trigger on any `hono` command, terminal-based Hono docs lookup, testing a Hono route locally, or shrinking a Hono bundle.
 ---
 
 # Hono CLI
